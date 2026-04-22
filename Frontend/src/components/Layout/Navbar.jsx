@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { HiMenu, HiX } from "react-icons/hi";
+import AuthModal from "../Auth/AuthModal";
+
 const Navbar = () => {
   const [open, setOpen] = useState(false);
 
@@ -23,9 +25,12 @@ const Navbar = () => {
         </nav>
 
         {/* Desktop Button */}
-        <button className="hidden lg:block bg-linear-to-r from-yellow-400 to-cyan-400 text-black px-5 py-2 rounded-lg font-medium hover:opacity-90 transition">
+        <button 
+        onClick={()=>setOpen(true)}
+        className="hidden lg:block bg-linear-to-r from-yellow-400 to-cyan-400 text-black px-5 py-2 rounded-lg font-medium hover:opacity-90 transition">
           Login / Sign Up
         </button>
+        <AuthModal isOpen={open} onClose={() => setOpen(false)} />
 
         {/* Mobile Menu Icon */}
         <button
