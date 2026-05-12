@@ -26,7 +26,7 @@ const Project = () => {
     tag: "Company Project · Completed",
     desc: "Customer relationship management tool for real business workflows — lead tracking, client data management and team collaboration.",
     tech: ["MERN Stack", "REST API", "Dashboard", "MongoDB"],
-    link: "https://github.com/iamkrn",
+    link: "https://immigration-crm-system.vercel.app/",
     featured: false,
   },
 ];
